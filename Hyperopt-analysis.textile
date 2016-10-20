@@ -1,0 +1,15 @@
+Blog From:  **http://fastml.com/optimizing-hyperparams-with-hyperopt/**
+Some useful software about hyper parameter:
+Spearmint (Python)
+BayesOpt (C++ with Python and Matlab/Octave interfaces)
+hyperopt (Python)
+SMAC (Java)
+REMBO (Matlab)
+MOE (C++/Python)
+
+...
+
+python-elm:
+http://elm.readthedocs.io/en/latest/usage.html
+https://github.com/zygmuntz/Python-ELM/blob/master/elm_notebook.py
+http://fastml.com/extreme-learning-machines/
