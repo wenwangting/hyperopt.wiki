@@ -1,0 +1,18 @@
+Blog From:  **http://fastml.com/optimizing-hyperparams-with-hyperopt/**
+Some useful software about hyper parameter:
+Spearmint (Python)
+BayesOpt (C++ with Python and Matlab/Octave interfaces)
+hyperopt (Python)
+SMAC (Java)
+REMBO (Matlab)
+MOE (C++/Python)
+
+     We have tried the first three from the list above. Spearmint and BayesOpt use Gaussian processes. One issue with GPs is that you have to choose priors. This is especially pronounced in case of BayesOpt: it looks like you need to tune hyperparams for the hyperparam tuner.
+     Hyperopt also uses a form of Bayesian optimization, specifically TPE, that is a tree of Parzen estimators. If you’re interested, details of the algorithm are in the Making a Science of Model Search paper.Making a Science of Model Search
+
+...
+
+python-elm:
+http://elm.readthedocs.io/en/latest/usage.html
+https://github.com/zygmuntz/Python-ELM/blob/master/elm_notebook.py
+http://fastml.com/extreme-learning-machines/
