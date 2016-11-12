@@ -1,0 +1,3 @@
+1. http://scikit-learn.org/stable/developers/utilities.html#developers-utils
+2. https://www.oschina.net/translate/python-performance-analysis?print
+   Using ***mprof*** and ***kerprof*** to analyze the performance of python snippets
